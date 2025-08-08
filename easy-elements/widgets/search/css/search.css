@@ -1,0 +1,154 @@
+:root {
+  --e-global-color-primary: #EAA638;
+}
+
+.eel-search-lightbox {
+  position: fixed;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999999;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  -webkit-transition: opacity 0.3s ease, visibility 0.3s ease;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  pointer-events: none;
+}
+
+.eel-search-lightbox.eel-lightbox {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.eel-search-content {
+  border-radius: 0;
+  position: relative;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  -webkit-transform: translateY(-80px);
+          transform: translateY(-80px);
+  opacity: 0;
+  -webkit-transition: opacity 0.4s ease, -webkit-transform 0.4s ease;
+  transition: opacity 0.4s ease, -webkit-transform 0.4s ease;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+  transition: transform 0.4s ease, opacity 0.4s ease, -webkit-transform 0.4s ease;
+  min-height: 550px;
+  display: -ms-grid;
+  display: grid;
+  place-content: center;
+  -webkit-transition-delay: 0.3s;
+          transition-delay: 0.3s;
+  z-index: 99;
+}
+
+.eel-search-content .eel-search-field {
+  width: 100%;
+  padding: 15px 15px 15px 40px;
+  border-radius: 8px 0 0 8px;
+  border: none;
+  margin-bottom: 0;
+  min-width: 400px;
+  outline: none;
+}
+
+.eel-search-content .eel-search-submit {
+  border: none;
+  width: 100%;
+  background: var(--e-global-color-primary);
+  padding: 14px 25px;
+  border-radius: 0 8px 8px 0px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.eel-search-content .eel-search-form {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  position: relative;
+}
+
+.eel-search-content .eel-search-form .eel-absl {
+  position: absolute;
+  left: 15px;
+  top: 12px;
+  font-size: 20px;
+}
+
+.contact-box-description {
+  -webkit-transition: all 0.5s ease 0s;
+  transition: all 0.5s ease 0s;
+}
+
+.eel-search-lightbox.eel-lightbox .eel-search-content {
+  -webkit-transform: translateY(0);
+          transform: translateY(0);
+  opacity: 1;
+}
+
+.eel-search-close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 20px;
+  border-radius: 100%;
+  border: none;
+  cursor: pointer;
+  background: red;
+  width: 30px;
+  height: 30px;
+  z-index: 1;
+  padding: 0;
+  display: -ms-grid;
+  display: grid;
+  place-content: center;
+  margin: 0 auto;
+}
+
+.eel-search-close-btn svg {
+  height: 1em;
+  fill: #fff;
+}
+
+.eel-search-open-btn {
+  cursor: pointer;
+  padding: 0;
+  font-size: 16px;
+  display: inline-block;
+}
+
+.eel-search-open-btn svg {
+  height: 1em;
+}
+
+.eel-search-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 0;
+  cursor: pointer;
+  background: #1F1F1F;
+  -webkit-transition: all .5s ease;
+  transition: all .5s ease;
+  z-index: 9;
+  top: 0;
+}
+
+.eel-lightbox .eel-search-overlay {
+  height: 100%;
+}
+/*# sourceMappingURL=search.css.map */

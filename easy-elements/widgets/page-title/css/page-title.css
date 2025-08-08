@@ -1,0 +1,40 @@
+:root {
+  --e-global-color-primary: #EAA638;
+}
+
+.eel-page-title {
+  line-height: 100%;
+  margin: 0;
+  position: relative;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 10px;
+}
+
+.eel-page-title .eel-border-left {
+  display: block;
+  width: 40px;
+  height: 1px;
+  background: #00000026;
+}
+
+.eel-highlighted {
+  color: var(--e-global-color-primary);
+}
+
+.eel-title-size-small .eel-page-title {
+  font-size: 16px;
+  text-transform: uppercase;
+  color: #0B3665;
+}
+
+.eel-border-position-right .eel-border-left {
+  -webkit-box-ordinal-group: 3;
+      -ms-flex-order: 2;
+          order: 2;
+}
+/*# sourceMappingURL=page-title.css.map */

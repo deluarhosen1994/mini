@@ -1,0 +1,148 @@
+:root {    
+    --e-global-color-primary: #FFD012;
+    --e-global-color-secondary: #0B3665;
+}
+
+// Base Button Styles
+.eel-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    text-align: center;
+    vertical-align: middle;
+    user-select: none;
+    transition: all 0.5s ease;
+    position: relative;
+    overflow: hidden;
+    white-space: nowrap;
+    line-height: 1.5;
+    padding: 10px 20px;
+    border-radius: 5px;
+    &:hover {
+        text-decoration: none;
+        transform: translateY(-1px);
+    }
+}
+
+.eel-button-primary {
+    background-color: var(--e-global-color-primary);
+    color: #ffffff;
+    &:hover {
+        background-color: var(--e-global-color-secondary);
+        border-color: var(--e-global-color-secondary);
+    }
+}
+.eel-button-outline {
+    background-color: transparent;
+    color: var(--e-global-color-secondary);
+    border: 2px solid var(--e-global-color-secondary);
+    &:hover {
+        background-color: var(--e-global-color-primary);
+    }
+}
+
+// Icon Styles - Comprehensive targeting
+.eel-button-icon-before,
+.eel-button-icon-after {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.eel-button-icon-before {
+    margin-right: 8px;
+}
+
+.eel-button-icon-after {
+    margin-left: 8px;
+}
+
+// Elementor Icon Styles
+.eel-button .elementor-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;    
+    i {
+        font-size: inherit;
+        color: inherit;
+    }    
+    svg {
+        width: 1em;
+        height: 1em;
+    }
+}
+
+// Ensure icons inherit button text color
+.eel-button .elementor-icon,
+.eel-button .elementor-icon i,
+.eel-button .elementor-icon svg {
+    color: inherit;
+}
+
+// Additional icon targeting for better compatibility
+.eel-button {
+    i,
+    svg,
+    .elementor-icon,
+    .elementor-icon i,
+    .elementor-icon svg,
+    .eicon,
+    .fas,
+    .far,
+    .fab,
+    .fa {
+        color: inherit;
+        font-size: inherit;
+    }
+    
+    svg,
+    .elementor-icon svg {
+        width: 1em;
+        height: 1em;
+    }
+}
+
+// Uploaded SVG and Image Icon Styles
+.eel-button {
+    img,
+    .eel-button-icon-before img,
+    .eel-button-icon-after img {
+        width: 1em;
+        height: 1em;
+        object-fit: contain;
+        vertical-align: middle;
+    }
+    
+    .eel-button-icon-before svg,
+    .eel-button-icon-after svg {
+        width: 1em;
+        height: 1em;
+        color: inherit;
+        vertical-align: middle;
+    }
+    
+    // Ensure uploaded SVG icons inherit button text color
+    .eel-button-icon-before svg path,
+    .eel-button-icon-after svg path {
+        fill: currentColor;
+    }
+}
+
+// Button Text
+.eel-button-text {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+
+@keyframes eel-button-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+

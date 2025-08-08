@@ -1,0 +1,33 @@
+.e-e-clients-logo .grid-wrap {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.e-e-clients-logo .grid-item {
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  padding: 15px;
+}
+
+.e-e-clients-logo .grid-item .ee--logo-img {
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+.e-e-clients-logo .ee--logo-img {
+  text-align: center;
+}
+
+.e-e-clients-logo .e-e-grid-img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+/*# sourceMappingURL=clients-logo.css.map */

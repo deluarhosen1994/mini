@@ -1,0 +1,4 @@
+.notice, .update-nag, .updated, .error, .is-dismissible,
+.notice-info, .notice-warning, .notice-success, .notice-error {
+    display: none !important;
+}

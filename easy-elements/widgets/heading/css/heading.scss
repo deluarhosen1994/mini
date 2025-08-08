@@ -1,0 +1,109 @@
+:root {
+    --e-global-color-primary: #FFD012;
+    --e-global-color-secondary: #0B3665;
+    --body-color: #121212bf;
+}
+
+.e-e-title {
+    color: var(--e-global-color-secondary);
+    margin-bottom: 16px;
+}
+
+.e-e-title a {
+    color: currentColor;
+}
+
+.e-e-title span {
+    color: var(--e-global-color-primary);
+}
+
+.e-e-description {
+    color: var(--body-color);
+    font-size: 20px;
+    line-height: 150%;
+}
+
+.eel-sub-heading{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    img,
+    svg{
+        height: 1em;
+    }
+    &.top{
+        display: block;
+        span{
+            display: block;
+        }
+    }
+    &.right{
+        flex-direction: row-reverse;
+    }
+}
+
+.eel--separator-icon-wrap{
+    svg{
+        height: 1em;
+    }
+}
+
+.eel--separator-icon{
+    height: 4px;
+    width: 50px;
+    background: var(--e-global-color-primary);
+    border-radius: 2px;
+    position: relative;
+    margin: 0 auto;
+    display: inline-block;
+    &.dotted{
+        &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            right: -10px;
+            display: inline-block;
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            background-color: var(--e-global-color-primary);
+            color: var(--e-global-color-primary);
+            box-shadow:9px 0 0 currentColor, 18px 0 0 currentColor;
+        }
+    }    
+}
+
+.eel_full_title_start,
+.eel_title_start .e-e-title{
+    border-left: 6px solid var(--e-global-color-primary);
+    display: inline-table;
+    padding-left: 10px;
+    width: 100%;    
+}
+
+.eel_full_title_end,
+.eel_title_end .e-e-title{    
+    border-right: 6px solid var(--e-global-color-primary);
+    display: inline-table;
+    padding-right: 10px;  
+    width: 100%;   
+}
+
+.eel-watermark {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    font-size: 120px;
+    font-weight: bold;
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(0, 0, 0, 0.3);
+    text-stroke: 1px rgba(0,0,0,0.3);
+    pointer-events: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    white-space: nowrap;
+    z-index: 0;
+    transform: translateY(-50%);
+    line-height: 60%;
+}
